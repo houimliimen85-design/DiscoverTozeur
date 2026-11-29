@@ -36,11 +36,11 @@ public class AccueilFragment extends Fragment {
         if (btnExplorer != null) {
             btnExplorer.setOnClickListener(v -> {
                 if (getActivity() instanceof MainActivity) {
-                    ((MainActivity) getActivity()).openFragment(new SitesFragment(), true);
+                    ((MainActivity) getActivity()).openFragment(new sitesFragment(), true);
                 } else if (isAdded()) {
                     getParentFragmentManager()
                             .beginTransaction()
-                            .replace(R.id.fragmentContainer, new SitesFragment())
+                            .replace(R.id.fragmentContainer, new sitesFragment())
                             .addToBackStack(null)
                             .commit();
                 }
@@ -60,9 +60,14 @@ public class AccueilFragment extends Fragment {
         }
 
         if (btnGoFavoris != null) {
-            btnGoFavoris.setOnClickListener(v ->
-                    Toast.makeText(getContext(), "Mes favoris", Toast.LENGTH_SHORT).show()
-            );
+            btnGoFavoris.setOnClickListener(v -> {
+                if (getActivity() instanceof MainActivity) {
+                    ((MainActivity) getActivity()).openFragment(
+                            new FavorisFragment(),
+                            true
+                    );
+                }
+            });
         }
     }
 }

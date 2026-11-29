@@ -53,7 +53,7 @@ public class MainActivity extends AppCompatActivity {
                 if (id == R.id.nav_accueil) {
                     openFragment(new AccueilFragment(), false);
                 } else if (id == R.id.nav_decouvrir) {
-                    openFragment(new SitesFragment(), true);
+                    openFragment(new sitesFragment(), true);
                 } else if (id == R.id.nav_favoris) {
                     openFragment(new AccueilFragment(), true);
                 } else if (id == R.id.nav_itineraires) {
