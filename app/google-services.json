@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1038544126622",
+    "firebase_url": "https://discovertozeur-d4b1d-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "discovertozeur-d4b1d",
+    "storage_bucket": "discovertozeur-d4b1d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1038544126622:android:91e6b90e48a0d80dd3f18f",
+        "android_client_info": {
+          "package_name": "com.example.discovertozeur"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBNqdGDvbIaO9mgnI884g6F0Cgsp3NRqTA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
