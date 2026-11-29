@@ -59,7 +59,8 @@ public class MainActivity extends AppCompatActivity {
                 } else if (id == R.id.nav_itineraires) {
                     openFragment(new AccueilFragment(), true);
                 } else if (id == R.id.nav_carte) {
-                    openFragment(new AccueilFragment(), true);
+                    openFragment(new CarteTouristiqueFragment(), true);
+
                 } else if (id == R.id.nav_a_propos) {
                     openFragment(new AccueilFragment(), true);
                 }

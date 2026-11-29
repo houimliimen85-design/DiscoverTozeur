@@ -25,7 +25,8 @@ public class AccueilFragment extends Fragment {
     }
 
     @Override
-    public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
+    public void onViewCreated(@NonNull View view,
+                              @Nullable Bundle savedInstanceState) {
         super.onViewCreated(view, savedInstanceState);
 
         Button btnExplorer = view.findViewById(R.id.btnExplorer);
@@ -36,32 +37,35 @@ public class AccueilFragment extends Fragment {
         if (btnExplorer != null) {
             btnExplorer.setOnClickListener(v -> {
                 if (getActivity() instanceof MainActivity) {
-                    ((MainActivity) getActivity()).openFragment(new SitesFragment(), true);
-                } else if (isAdded()) {
-                    getParentFragmentManager()
-                            .beginTransaction()
-                            .replace(R.id.fragmentContainer, new SitesFragment())
-                            .addToBackStack(null)
-                            .commit();
+                    ((MainActivity) getActivity())
+                            .openFragment(new SitesFragment(), true);
                 }
             });
         }
 
         if (btnGoItineraires != null) {
             btnGoItineraires.setOnClickListener(v ->
-                    Toast.makeText(getContext(), "Itinéraires", Toast.LENGTH_SHORT).show()
+                    Toast.makeText(getContext(),
+                            "Itinéraires",
+                            Toast.LENGTH_SHORT).show()
             );
         }
 
+
         if (btnGoCarte != null) {
-            btnGoCarte.setOnClickListener(v ->
-                    Toast.makeText(getContext(), "Carte touristique", Toast.LENGTH_SHORT).show()
-            );
+            btnGoCarte.setOnClickListener(v -> {
+                if (getActivity() instanceof MainActivity) {
+                    ((MainActivity) getActivity())
+                            .openFragment(new CarteTouristiqueFragment(), true);
+                }
+            });
         }
 
         if (btnGoFavoris != null) {
             btnGoFavoris.setOnClickListener(v ->
-                    Toast.makeText(getContext(), "Mes favoris", Toast.LENGTH_SHORT).show()
+                    Toast.makeText(getContext(),
+                            "Mes favoris",
+                            Toast.LENGTH_SHORT).show()
             );
         }
     }
