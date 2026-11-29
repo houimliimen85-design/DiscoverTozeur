@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Discover Tunisia</string>
+    <string name="accueil_subtitle">Explorez le patrimoine tunisien, les sites naturels et préparez vos visites.</string>
+    <string name="featured_title">À la une : Tozeur</string>
+    <string name="featured_desc">Découvrez la beauté du sud tunisien, ses oasis et ses trésors culturels.</string>
+    <string name="desc_tozeur_image">Oasis de Tozeur illustrant la découverte des sites touristiques à travers toute la Tunisie</string>
+    <string name="btn_explorer_sites">Découvrir les sites</string>
+    <string name="btn_itineraires">Itinéraires</string>
+    <string name="btn_carte">Carte touristique</string>
+    <string name="btn_favoris">Mes favoris</string>
+    <string name="popular_destinations_title">Destinations populaires en Tunisie</string>
+    <string name="dest_1">• Oasis de Chebika (Tozeur)</string>
+    <string name="dest_2">• Amphithéâtre d\'El Jem (Mahdia)</string>
+    <string name="dest_3">• Médina de Tunis (Tunis)</string>
+    <string name="dest_4">• Île de Djerba (Médenine)</string>
+    <string name="btn_mes_favoris">Mes favoris</string>
+    <string name="btn_decouvrir_sites">Découvrir les sites</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+</resources>
