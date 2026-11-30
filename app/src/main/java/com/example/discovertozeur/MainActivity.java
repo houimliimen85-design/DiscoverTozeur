@@ -2,9 +2,9 @@ package com.example.discovertozeur;
 
 import android.os.Bundle;
 import android.view.MenuItem;
+import android.widget.Toast;
 
 import androidx.activity.EdgeToEdge;
-import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
 import androidx.core.view.GravityCompat;
@@ -32,49 +32,64 @@ public class MainActivity extends AppCompatActivity {
         navigationView = findViewById(R.id.navigationView);
 
         ViewCompat.setOnApplyWindowInsetsListener(drawerLayout, (v, insets) -> {
-            Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
-            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
+            Insets systemBars = insets.getInsets(
+                    WindowInsetsCompat.Type.systemBars()
+            );
+            v.setPadding(
+                    systemBars.left,
+                    systemBars.top,
+                    systemBars.right,
+                    systemBars.bottom
+            );
             return insets;
         });
 
         setSupportActionBar(toolbar);
-        toolbar.setNavigationOnClickListener(v -> drawerLayout.openDrawer(GravityCompat.START));
+
+        toolbar.setNavigationOnClickListener(v ->
+                drawerLayout.openDrawer(GravityCompat.START)
+        );
 
         if (savedInstanceState == null) {
             openFragment(new AccueilFragment(), false);
             navigationView.setCheckedItem(R.id.nav_accueil);
         }
 
-        navigationView.setNavigationItemSelectedListener(new NavigationView.OnNavigationItemSelectedListener() {
-            @Override
-            public boolean onNavigationItemSelected(@NonNull MenuItem item) {
-                int id = item.getItemId();
+        navigationView.setNavigationItemSelectedListener(item -> {
+            int id = item.getItemId();
 
-                if (id == R.id.nav_accueil) {
-                    openFragment(new AccueilFragment(), false);
-                } else if (id == R.id.nav_decouvrir) {
-                    openFragment(new SitesFragment(), true);
-                } else if (id == R.id.nav_favoris) {
-                    openFragment(new AccueilFragment(), true);
-                } else if (id == R.id.nav_itineraires) {
-                    openFragment(new AccueilFragment(), true);
-                } else if (id == R.id.nav_carte) {
-                    openFragment(new CarteTouristiqueFragment(), true);
+            if (id == R.id.nav_accueil) {
+                openFragment(new AccueilFragment(), false);
 
-                } else if (id == R.id.nav_a_propos) {
-                    openFragment(new AccueilFragment(), true);
-                }
+            } else if (id == R.id.nav_decouvrir) {
+                openFragment(new MapFragment(), true);
 
-                drawerLayout.closeDrawer(GravityCompat.START);
-                return true;
+            } else if (id == R.id.nav_favoris) {
+                showMessage("Mes favoris");
+
+            } else if (id == R.id.nav_itineraires) {
+                openFragment(new itinerairesFragment(), true);
+
+            } else if (id == R.id.nav_carte) {
+                openFragment(new CarteTouristiqueFragment(), true);
+
+            } else if (id == R.id.nav_a_propos) {
+                openFragment(new AProposFragment(), true);
             }
+
+            drawerLayout.closeDrawer(GravityCompat.START);
+            return true;
         });
     }
 
     public void selectMenuItem(int menuItemId) {
-        if (navigationView != null && navigationView.getMenu().findItem(menuItemId) != null) {
-            navigationView.setCheckedItem(menuItemId);
-            navigationView.getMenu().performIdentifierAction(menuItemId, 0);
+        if (navigationView != null) {
+            MenuItem item = navigationView.getMenu().findItem(menuItemId);
+
+            if (item != null) {
+                navigationView.setCheckedItem(menuItemId);
+                navigationView.getMenu().performIdentifierAction(menuItemId, 0);
+            }
         }
     }
 
@@ -82,14 +97,32 @@ public class MainActivity extends AppCompatActivity {
         if (isFinishing() || isDestroyed()) {
             return;
         }
-        androidx.fragment.app.FragmentTransaction transaction = getSupportFragmentManager()
-                .beginTransaction()
-                .replace(R.id.fragmentContainer, fragment);
+
+        androidx.fragment.app.FragmentTransaction transaction =
+                getSupportFragmentManager()
+                        .beginTransaction()
+                        .replace(R.id.fragmentContainer, fragment);
 
         if (addToBackStack) {
             transaction.addToBackStack(null);
         }
 
         transaction.commit();
+    }
+
+    private void showMessage(String message) {
+        Toast.makeText(this, message, Toast.LENGTH_SHORT).show();
+    }
+
+    public void handleOnBackPressed() {
+        if (drawerLayout.isDrawerOpen(GravityCompat.START)) {
+            drawerLayout.closeDrawer(GravityCompat.START);
+
+        } else if (getSupportFragmentManager().getBackStackEntryCount() > 0) {
+            getSupportFragmentManager().popBackStack();
+
+        } else {
+            super.onBackPressed();
+        }
     }
 }
