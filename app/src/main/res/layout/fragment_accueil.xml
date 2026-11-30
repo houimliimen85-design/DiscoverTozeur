@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="#F7F5EE"
-    android:fillViewport="true"
-    android:padding="12dp">
+    android:padding="16dp">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -18,24 +18,24 @@
             android:layout_height="wrap_content"
             android:text="@string/app_name"
             android:textColor="#2E3A2F"
-            android:textSize="24sp"
+            android:textSize="26sp"
             android:textStyle="bold" />
 
         <TextView
             android:id="@+id/tvAppSubtitle"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="2dp"
+            android:layout_marginTop="4dp"
             android:text="@string/accueil_subtitle"
             android:textColor="#5A635B"
-            android:textSize="13sp" />
+            android:textSize="14sp" />
 
         <com.google.android.material.card.MaterialCardView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="10dp"
-            app:cardCornerRadius="16dp"
-            app:cardElevation="4dp">
+            android:layout_marginTop="16dp"
+            app:cardCornerRadius="14dp"
+            app:cardElevation="3dp">
 
             <LinearLayout
                 android:layout_width="match_parent"
@@ -45,16 +45,16 @@
                 <ImageView
                     android:id="@+id/imgTozeur"
                     android:layout_width="match_parent"
-                    android:layout_height="150dp"
-                    android:contentDescription="Tozeur"
+                    android:layout_height="200dp"
+                    android:src="@drawable/tozeur"
                     android:scaleType="centerCrop"
-                    android:src="@drawable/tozeur" />
+                    android:contentDescription="Vue touristique de Tozeur" />
 
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:orientation="vertical"
-                    android:padding="12dp">
+                    android:padding="16dp">
 
                     <TextView
                         android:id="@+id/tvFeaturedTitle"
@@ -62,150 +62,84 @@
                         android:layout_height="wrap_content"
                         android:text="@string/featured_title"
                         android:textColor="#2E3A2F"
-                        android:textSize="18sp"
+                        android:textSize="19sp"
                         android:textStyle="bold" />
 
                     <TextView
                         android:id="@+id/tvFeaturedDesc"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:layout_marginTop="4dp"
+                        android:layout_marginTop="6dp"
                         android:text="@string/featured_desc"
                         android:textColor="#4F5850"
-                        android:textSize="13sp" />
+                        android:textSize="14sp" />
 
-                    <!-- 3 أزرار في الصف الأول + 2 في الصف الثاني -->
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnExplorer"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:text="@string/btn_decouvrir_sites"
+                        android:textAllCaps="false"
+                        android:textColor="#FFFFFF"
+                        app:backgroundTint="#5B6E58"
+                        app:cornerRadius="24dp" />
+
                     <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:layout_marginTop="8dp"
-                        android:orientation="vertical">
+                        android:layout_marginTop="10dp"
+                        android:orientation="horizontal"
+                        android:baselineAligned="false">
 
-                        <LinearLayout
-                            android:layout_width="match_parent"
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnGoItineraires"
+                            android:layout_width="0dp"
                             android:layout_height="wrap_content"
-                            android:orientation="horizontal"
-                            android:weightSum="3">
+                            android:layout_weight="1"
+                            android:layout_marginEnd="6dp"
+                            android:text="@string/btn_itineraires"
+                            android:textAllCaps="false"
+                            android:textColor="#FFFFFF"
+                            app:backgroundTint="#5B6E58"
+                            app:cornerRadius="24dp" />
 
-                            <com.google.android.material.button.MaterialButton
-                                android:id="@+id/btnExplorer"
-                                android:layout_width="0dp"
-                                android:layout_height="wrap_content"
-                                android:layout_marginEnd="4dp"
-                                android:layout_weight="1"
-                                android:ellipsize="end"
-                                android:insetTop="0dp"
-                                android:insetBottom="0dp"
-                                android:maxLines="1"
-                                android:minWidth="0dp"
-                                android:minHeight="0dp"
-                                android:paddingHorizontal="4dp"
-                                android:paddingVertical="6dp"
-                                android:text="Découvrir les sites"
-                                android:textAllCaps="false"
-                                android:textColor="#FFFFFF"
-                                android:textSize="10sp"
-                                app:backgroundTint="#5B6E58"
-                                app:cornerRadius="12dp" />
-
-                            <com.google.android.material.button.MaterialButton
-                                android:id="@+id/btnGoItineraires"
-                                android:layout_width="0dp"
-                                android:layout_height="wrap_content"
-                                android:layout_marginHorizontal="4dp"
-                                android:layout_weight="1"
-                                android:ellipsize="end"
-                                android:insetTop="0dp"
-                                android:insetBottom="0dp"
-                                android:maxLines="1"
-                                android:minWidth="0dp"
-                                android:minHeight="0dp"
-                                android:paddingHorizontal="4dp"
-                                android:paddingVertical="6dp"
-                                android:text="Itinéraires"
-                                android:textAllCaps="false"
-                                android:textColor="#FFFFFF"
-                                android:textSize="10sp"
-                                app:backgroundTint="#5B6E58"
-                                app:cornerRadius="12dp" />
-
-                            <com.google.android.material.button.MaterialButton
-                                android:id="@+id/btnGoCarte"
-                                android:layout_width="0dp"
-                                android:layout_height="wrap_content"
-                                android:layout_marginStart="4dp"
-                                android:layout_weight="1"
-                                android:ellipsize="end"
-                                android:insetTop="0dp"
-                                android:insetBottom="0dp"
-                                android:maxLines="1"
-                                android:minWidth="0dp"
-                                android:minHeight="0dp"
-                                android:paddingHorizontal="4dp"
-                                android:paddingVertical="6dp"
-                                android:text="Carte touristique"
-                                android:textAllCaps="false"
-                                android:textColor="#FFFFFF"
-                                android:textSize="10sp"
-                                app:backgroundTint="#5B6E58"
-                                app:cornerRadius="12dp" />
-
-                        </LinearLayout>
-
-                        <LinearLayout
-                            android:layout_width="match_parent"
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnGoCarte"
+                            android:layout_width="0dp"
                             android:layout_height="wrap_content"
-                            android:layout_marginTop="6dp"
-                            android:orientation="horizontal"
-                            android:weightSum="2">
-
-                            <com.google.android.material.button.MaterialButton
-                                android:id="@+id/btnGoFavoris"
-                                android:layout_width="0dp"
-                                android:layout_height="wrap_content"
-                                android:layout_marginEnd="6dp"
-                                android:layout_weight="1"
-                                android:ellipsize="end"
-                                android:insetTop="0dp"
-                                android:insetBottom="0dp"
-                                android:maxLines="1"
-                                android:minWidth="0dp"
-                                android:minHeight="0dp"
-                                android:paddingHorizontal="10dp"
-                                android:paddingVertical="6dp"
-                                android:text="Mes favoris"
-                                android:textAllCaps="false"
-                                android:textColor="#FFFFFF"
-                                android:textSize="11sp"
-                                app:backgroundTint="#5B6E58"
-                                app:cornerRadius="12dp" />
-
-                            <com.google.android.material.button.MaterialButton
-                                android:id="@+id/btnCinq"
-                                android:layout_width="0dp"
-                                android:layout_height="wrap_content"
-                                android:layout_marginStart="6dp"
-                                android:layout_weight="1"
-                                android:ellipsize="end"
-                                android:insetTop="0dp"
-                                android:insetBottom="0dp"
-                                android:maxLines="1"
-                                android:minWidth="0dp"
-                                android:minHeight="0dp"
-                                android:paddingHorizontal="10dp"
-                                android:paddingVertical="6dp"
-                                android:text="À propos"
-                                android:textAllCaps="false"
-                                android:textColor="#FFFFFF"
-                                android:textSize="11sp"
-                                app:backgroundTint="#5B6E58"
-                                app:cornerRadius="12dp" />
-
-                        </LinearLayout>
+                            android:layout_weight="1"
+                            android:layout_marginStart="6dp"
+                            android:text="@string/btn_carte"
+                            android:textAllCaps="false"
+                            android:textColor="#FFFFFF"
+                            app:backgroundTint="#5B6E58"
+                            app:cornerRadius="24dp" />
 
                     </LinearLayout>
 
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnGoFavoris"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:text="@string/btn_mes_favoris"
+                        android:textAllCaps="false"
+                        android:textColor="#FFFFFF"
+                        app:backgroundTint="#5B6E58"
+                        app:cornerRadius="24dp" />
+
                 </LinearLayout>
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnCinq"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="À propos"
+                    android:textAllCaps="false"
+                    android:textColor="#FFFFFF"
+                    app:backgroundTint="#5B6E58"
+                    app:cornerRadius="24dp" />
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
 
@@ -213,169 +147,40 @@
             android:id="@+id/tvPopularTitle"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="14dp"
-            android:layout_marginBottom="8dp"
+            android:layout_marginTop="20dp"
             android:text="@string/popular_destinations_title"
             android:textColor="#2E3A2F"
-            android:textSize="18sp"
+            android:textSize="17sp"
             android:textStyle="bold" />
-
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="horizontal"
-            android:weightSum="2">
-
-            <com.google.android.material.card.MaterialCardView
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_marginEnd="6dp"
-                android:layout_weight="1"
-                app:cardCornerRadius="14dp"
-                app:cardElevation="3dp">
-
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:orientation="vertical">
-
-                    <ImageView
-                        android:layout_width="match_parent"
-                        android:layout_height="95dp"
-                        android:contentDescription="Chebika"
-                        android:scaleType="centerCrop"
-                        android:src="@drawable/chbika" />
-
-                    <TextView
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:padding="8dp"
-                        android:text="Oasis de Chebika"
-                        android:textColor="#2E3A2F"
-                        android:textSize="13sp"
-                        android:textStyle="bold" />
-
-                </LinearLayout>
-            </com.google.android.material.card.MaterialCardView>
-
-            <com.google.android.material.card.MaterialCardView
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_marginStart="6dp"
-                android:layout_weight="1"
-                app:cardCornerRadius="14dp"
-                app:cardElevation="3dp">
-
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:orientation="vertical">
-
-                    <ImageView
-                        android:layout_width="match_parent"
-                        android:layout_height="95dp"
-                        android:contentDescription="Tamerza"
-                        android:scaleType="centerCrop"
-                        android:src="@drawable/tamarza" />
-
-                    <TextView
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:padding="8dp"
-                        android:text="Oasis de Tamerza"
-                        android:textColor="#2E3A2F"
-                        android:textSize="13sp"
-                        android:textStyle="bold" />
-
-                </LinearLayout>
-            </com.google.android.material.card.MaterialCardView>
-
-        </LinearLayout>
-
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:orientation="horizontal"
-            android:weightSum="2">
-
-            <com.google.android.material.card.MaterialCardView
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_marginEnd="6dp"
-                android:layout_weight="1"
-                app:cardCornerRadius="14dp"
-                app:cardElevation="3dp">
-
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:orientation="vertical">
-
-                    <ImageView
-                        android:layout_width="match_parent"
-                        android:layout_height="95dp"
-                        android:contentDescription="Chott El Jerid"
-                        android:scaleType="centerCrop"
-                        android:src="@drawable/chatjrid" />
-
-                    <TextView
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:padding="8dp"
-                        android:text="Chott El Jerid"
-                        android:textColor="#2E3A2F"
-                        android:textSize="13sp"
-                        android:textStyle="bold" />
-
-                </LinearLayout>
-            </com.google.android.material.card.MaterialCardView>
-
-            <com.google.android.material.card.MaterialCardView
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_marginStart="6dp"
-                android:layout_weight="1"
-                app:cardCornerRadius="14dp"
-                app:cardElevation="3dp">
-
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:orientation="vertical">
-
-                    <ImageView
-                        android:layout_width="match_parent"
-                        android:layout_height="95dp"
-                        android:contentDescription="Ong Jmal"
-                        android:scaleType="centerCrop"
-                        android:src="@drawable/ongjmal" />
-
-                    <TextView
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:padding="8dp"
-                        android:text="Ong Jmal"
-                        android:textColor="#2E3A2F"
-                        android:textSize="13sp"
-                        android:textStyle="bold" />
-
-                </LinearLayout>
-            </com.google.android.material.card.MaterialCardView>
-
-        </LinearLayout>
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="12dp"
-            android:layout_marginBottom="8dp"
-            android:gravity="center"
-            android:text="Explorez la beauté de la Tunisie"
-            android:textColor="#5B6E58"
-            android:textSize="13sp"
-            android:textStyle="italic" />
+            android:layout_marginTop="8dp"
+            android:text="@string/dest_1"
+            android:textSize="14sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="@string/dest_2"
+            android:textSize="14sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="@string/dest_3"
+            android:textSize="14sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="16dp"
+            android:text="@string/dest_4"
+            android:textSize="14sp" />
 
     </LinearLayout>
-
 </ScrollView>

@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+android:background="#FFF9F2"
+android:fillViewport="true">
+
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="#155B43"
+        android:gravity="center_vertical"
+        android:padding="12dp">
+
+        <ImageButton
+            android:id="@+id/btnRetour"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@android:drawable/ic_media_previous"
+            android:background="@android:color/transparent"
+            android:contentDescription="Retour" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Discover Tozeur"
+            android:textColor="#FFFFFF"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:gravity="center"/>
+
+    </LinearLayout>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Itinéraires touristiques"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#155B43"
+        android:padding="16dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Découvrez les plus beaux endroits de Tozeur"
+        android:textSize="15sp"
+        android:textColor="#666666"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp"
+        android:paddingBottom="12dp"/>
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#FFFFFF"
+        android:layout_margin="10dp"
+        android:padding="14dp"
+        android:elevation="3dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=" Oasis de Chebika"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:textColor="#155B43"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Une magnifique oasis au cœur des montagnes."
+            android:textSize="14sp"
+            android:textColor="#666666"
+            android:paddingTop="6dp"/>
+
+        <ImageView
+            android:id="@+id/imgChebika"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="10dp"
+            android:scaleType="centerCrop"
+            android:contentDescription="Oasis de Chebika"
+            android:src="@drawable/chbika" />
+
+        <Button
+            android:id="@+id/btnChebika"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Voir sur la carte"
+            android:backgroundTint="#155B43"
+            android:textColor="#FFFFFF"/>
+
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#FFFFFF"
+        android:layout_margin="10dp"
+        android:padding="14dp"
+        android:elevation="3dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=" Tamerza"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:textColor="#155B43"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Découvrez les cascades et les paysages naturels."
+            android:textSize="14sp"
+            android:textColor="#666666"
+            android:paddingTop="6dp"/>
+
+
+        <ImageView
+            android:id="@+id/imgTamerza"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="10dp"
+            android:scaleType="centerCrop"
+            android:contentDescription="Tamerza"
+            android:src="@drawable/image" />
+
+        <Button
+            android:id="@+id/btnTamerza"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Voir sur la carte"
+            android:backgroundTint="#155B43"
+            android:textColor="#FFFFFF"/>
+
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#FFFFFF"
+        android:layout_margin="10dp"
+        android:padding="14dp"
+        android:elevation="3dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=" Ong Jmel"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:textColor="#155B43"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Explorez les paysages du désert tunisien."
+            android:textSize="14sp"
+            android:textColor="#666666"
+            android:paddingTop="6dp"/>
+
+
+        <ImageView
+            android:id="@+id/imgOngJmel"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="10dp"
+            android:scaleType="centerCrop"
+            android:contentDescription="Ong Jmel"
+            android:src="@drawable/images1" />
+
+        <Button
+            android:id="@+id/btnOngJmel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Voir sur la carte"
+            android:backgroundTint="#155B43"
+            android:textColor="#FFFFFF"/>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#FFFFFF"
+        android:layout_margin="10dp"
+        android:padding="14dp"
+        android:elevation="3dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=" Chott el Jerid"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:textColor="#155B43"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Admirez un paysage désertique unique."
+            android:textSize="14sp"
+            android:textColor="#666666"
+            android:paddingTop="6dp"/>
+
+
+        <ImageView
+            android:id="@+id/imgChott"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="10dp"
+            android:scaleType="centerCrop"
+            android:contentDescription="Chott el Jerid"
+            android:src="@drawable/chott" />
+
+        <Button
+            android:id="@+id/btnChott"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Voir sur la carte"
+            android:backgroundTint="#155B43"
+            android:textColor="#FFFFFF"/>
+
+    </LinearLayout>
+
+</LinearLayout>
+</ScrollView>
+

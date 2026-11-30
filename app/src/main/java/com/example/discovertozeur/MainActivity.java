@@ -4,8 +4,12 @@ import android.os.Bundle;
 import android.view.MenuItem;
 import android.widget.Toast;
 
+import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
+import androidx.core.graphics.Insets;
 import androidx.core.view.GravityCompat;
+import androidx.core.view.ViewCompat;
+import androidx.core.view.WindowInsetsCompat;
 import androidx.drawerlayout.widget.DrawerLayout;
 import androidx.fragment.app.Fragment;
 
@@ -20,11 +24,25 @@ public class MainActivity extends AppCompatActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        EdgeToEdge.enable(this);
         setContentView(R.layout.activity_main);
 
         drawerLayout = findViewById(R.id.drawerLayout);
         MaterialToolbar toolbar = findViewById(R.id.toolbar);
         navigationView = findViewById(R.id.navigationView);
+
+        ViewCompat.setOnApplyWindowInsetsListener(drawerLayout, (v, insets) -> {
+            Insets systemBars = insets.getInsets(
+                    WindowInsetsCompat.Type.systemBars()
+            );
+            v.setPadding(
+                    systemBars.left,
+                    systemBars.top,
+                    systemBars.right,
+                    systemBars.bottom
+            );
+            return insets;
+        });
 
         setSupportActionBar(toolbar);
 
@@ -42,16 +60,21 @@ public class MainActivity extends AppCompatActivity {
 
             if (id == R.id.nav_accueil) {
                 openFragment(new AccueilFragment(), false);
+
             } else if (id == R.id.nav_decouvrir) {
-                openFragment(new sitesFragment(), true);
+                openFragment(new MapFragment(), true);
+
             } else if (id == R.id.nav_favoris) {
                 showMessage("Mes favoris");
+
             } else if (id == R.id.nav_itineraires) {
-                showMessage("Mes itinéraires");
+                openFragment(new itinerairesFragment(), true);
+
             } else if (id == R.id.nav_carte) {
-                showMessage("Carte touristique");
+                openFragment(new CarteTouristiqueFragment(), true);
+
             } else if (id == R.id.nav_a_propos) {
-                showMessage("À propos de Discover Tozeur");
+                openFragment(new AProposFragment(), true);
             }
 
             drawerLayout.closeDrawer(GravityCompat.START);
@@ -59,12 +82,13 @@ public class MainActivity extends AppCompatActivity {
         });
     }
 
-    public void selectMenuItem(int itemId) {
+    public void selectMenuItem(int menuItemId) {
         if (navigationView != null) {
-            MenuItem item = navigationView.getMenu().findItem(itemId);
+            MenuItem item = navigationView.getMenu().findItem(menuItemId);
+
             if (item != null) {
-                item.setChecked(true);
-                navigationView.getMenu().performIdentifierAction(itemId, 0);
+                navigationView.setCheckedItem(menuItemId);
+                navigationView.getMenu().performIdentifierAction(menuItemId, 0);
             }
         }
     }
@@ -93,8 +117,10 @@ public class MainActivity extends AppCompatActivity {
     public void handleOnBackPressed() {
         if (drawerLayout.isDrawerOpen(GravityCompat.START)) {
             drawerLayout.closeDrawer(GravityCompat.START);
+
         } else if (getSupportFragmentManager().getBackStackEntryCount() > 0) {
             getSupportFragmentManager().popBackStack();
+
         } else {
             super.onBackPressed();
         }
