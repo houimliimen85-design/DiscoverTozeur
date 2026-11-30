@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7F5EE"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="À propos de Discover Tunisia"
+            android:textColor="#2457C5"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Bienvenue dans Discover Tunisia !"
+            android:textColor="#222222"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:paddingTop="20dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Discover Tunisia est une application mobile qui vous aide à découvrir les richesses touristiques de la Tunisie, notamment la région de Tozeur."
+            android:textColor="#444444"
+            android:textSize="16sp"
+            android:lineSpacingExtra="6dp"
+            android:paddingTop="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Fonctionnalités principales"
+            android:textColor="#2457C5"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:paddingTop="25dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• Découvrir les sites touristiques\n\n• Consulter les informations des destinations\n\n• Explorer la carte touristique interactive\n\n• Découvrir les itinéraires\n\n• Enregistrer ses lieux favoris"
+            android:textColor="#444444"
+            android:textSize="16sp"
+            android:lineSpacingExtra="5dp"
+            android:paddingTop="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Notre objectif"
+            android:textColor="#2457C5"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:paddingTop="25dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Faciliter la découverte du patrimoine culturel et naturel tunisien et accompagner les visiteurs dans la préparation de leurs voyages."
+            android:textColor="#444444"
+            android:textSize="16sp"
+            android:lineSpacingExtra="6dp"
+            android:paddingTop="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Application Discover Tunisia\nVersion 1.0"
+            android:textColor="#777777"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:paddingTop="35dp"
+            android:paddingBottom="20dp" />
+
+    </LinearLayout>
+</ScrollView>

@@ -33,7 +33,17 @@ public class AccueilFragment extends Fragment {
         Button btnGoItineraires = view.findViewById(R.id.btnGoItineraires);
         Button btnGoCarte = view.findViewById(R.id.btnGoCarte);
         Button btnGoFavoris = view.findViewById(R.id.btnGoFavoris);
+        Button btnAPropos = view.findViewById(R.id.btnCinq);
 
+        if (btnAPropos != null) {
+            btnAPropos.setOnClickListener(v -> {
+                if (getActivity() instanceof MainActivity) {
+                    ((MainActivity) getActivity()).openFragment(
+                            new AProposFragment(), true
+                    );
+                }
+            });
+        }
         if (btnExplorer != null) {
             btnExplorer.setOnClickListener(v -> {
                 if (getActivity() instanceof MainActivity) {
