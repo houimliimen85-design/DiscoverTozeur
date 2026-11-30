@@ -1,3 +1,4 @@
+
 package com.example.discovertozeur;
 
 import android.os.Bundle;
@@ -5,7 +6,6 @@ import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.Button;
-import android.widget.Toast;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -18,14 +18,23 @@ public class AccueilFragment extends Fragment {
 
     @Nullable
     @Override
-    public View onCreateView(@NonNull LayoutInflater inflater,
-                             @Nullable ViewGroup container,
-                             @Nullable Bundle savedInstanceState) {
-        return inflater.inflate(R.layout.fragment_accueil, container, false);
+    public View onCreateView(
+            @NonNull LayoutInflater inflater,
+            @Nullable ViewGroup container,
+            @Nullable Bundle savedInstanceState) {
+
+        return inflater.inflate(
+                R.layout.fragment_accueil,
+                container,
+                false
+        );
     }
 
     @Override
-    public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
+    public void onViewCreated(
+            @NonNull View view,
+            @Nullable Bundle savedInstanceState) {
+
         super.onViewCreated(view, savedInstanceState);
 
         Button btnExplorer = view.findViewById(R.id.btnExplorer);
@@ -33,41 +42,34 @@ public class AccueilFragment extends Fragment {
         Button btnGoCarte = view.findViewById(R.id.btnGoCarte);
         Button btnGoFavoris = view.findViewById(R.id.btnGoFavoris);
 
-        if (btnExplorer != null) {
-            btnExplorer.setOnClickListener(v -> {
-                if (getActivity() instanceof MainActivity) {
-                    ((MainActivity) getActivity()).openFragment(new sitesFragment(), true);
-                } else if (isAdded()) {
-                    getParentFragmentManager()
-                            .beginTransaction()
-                            .replace(R.id.fragmentContainer, new sitesFragment())
-                            .addToBackStack(null)
-                            .commit();
-                }
-            });
-        }
+        // Explorer
+        btnExplorer.setOnClickListener(v ->
+                ouvrirPage(new sitesFragment())
+        );
 
-        if (btnGoItineraires != null) {
-            btnGoItineraires.setOnClickListener(v ->
-                    Toast.makeText(getContext(), "Itinéraires", Toast.LENGTH_SHORT).show()
-            );
-        }
+        // Itinéraires
+        btnGoItineraires.setOnClickListener(v ->
+                ouvrirPage(new itinerairesFragment())
+        );
 
-        if (btnGoCarte != null) {
-            btnGoCarte.setOnClickListener(v ->
-                    Toast.makeText(getContext(), "Carte touristique", Toast.LENGTH_SHORT).show()
-            );
-        }
+        // Carte
+        btnGoCarte.setOnClickListener(v ->
+                ouvrirPage(new MapFragment())
+        );
 
-        if (btnGoFavoris != null) {
-            btnGoFavoris.setOnClickListener(v -> {
-                if (getActivity() instanceof MainActivity) {
-                    ((MainActivity) getActivity()).openFragment(
-                            new FavorisFragment(),
-                            true
-                    );
-                }
-            });
-        }
+        // Favoris
+        btnGoFavoris.setOnClickListener(v ->
+                ouvrirPage(new FavorisFragment())
+        );
+    }
+
+    private void ouvrirPage(Fragment fragment) {
+
+        requireActivity()
+                .getSupportFragmentManager()
+                .beginTransaction()
+                .replace(R.id.fragmentContainer, fragment)
+                .addToBackStack(null)
+                .commit();
     }
 }
