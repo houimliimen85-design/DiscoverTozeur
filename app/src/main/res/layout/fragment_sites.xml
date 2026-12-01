@@ -29,7 +29,7 @@
             android:textSize="14sp"
             android:textColor="#4B5563" />
 
-        <!-- بطاقة 1 : توزر -->
+
         <com.google.android.material.card.MaterialCardView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -51,14 +51,33 @@
                     android:src="@drawable/tozeur"
                     android:contentDescription="Tozeur" />
 
-                <TextView
+                <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="10dp"
-                    android:text="Palmeraie et Médina de Tozeur"
-                    android:textSize="17sp"
-                    android:textStyle="bold"
-                    android:textColor="#111827" />
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginTop="10dp"
+                        android:text="Palmeraie et Médina de Tozeur"
+                        android:textSize="17sp"
+                        android:textStyle="bold"
+                        android:textColor="#111827" />
+
+                    <TextView
+                        android:id="@+id/heartTozeur"
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:text="♡"
+                        android:textSize="32sp"
+                        android:textColor="#E53935"
+                        android:padding="5dp"
+                        android:clickable="true"
+                        android:focusable="true" />
+                </LinearLayout>
 
                 <TextView
                     android:layout_width="match_parent"
@@ -81,7 +100,7 @@
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
 
-        <!-- بطاقة 2 : شبيكة / الصحراء -->
+
         <com.google.android.material.card.MaterialCardView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -95,13 +114,32 @@
                 android:orientation="vertical"
                 android:padding="14dp">
 
-                <TextView
+                <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="Oasis de montagne : Chebika &amp; Tamerza"
-                    android:textSize="17sp"
-                    android:textStyle="bold"
-                    android:textColor="#111827" />
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Oasis de montagne : Chebika &amp; Tamerza"
+                        android:textSize="17sp"
+                        android:textStyle="bold"
+                        android:textColor="#111827" />
+
+                    <TextView
+                        android:id="@+id/heartChebika"
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:text="♡"
+                        android:textSize="32sp"
+                        android:textColor="#E53935"
+                        android:padding="5dp"
+                        android:clickable="true"
+                        android:focusable="true" />
+                </LinearLayout>
 
                 <TextView
                     android:layout_width="match_parent"
@@ -139,13 +177,35 @@
                 android:orientation="vertical"
                 android:padding="14dp">
 
-                <TextView
+                <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="Patrimoine de Tunisie : El Jem &amp; Sidi Bou Saïd"
-                    android:textSize="17sp"
-                    android:textStyle="bold"
-                    android:textColor="#111827" />
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Patrimoine de Tunisie : El Jem &amp; Sidi Bou Saïd"
+                        android:textSize="17sp"
+                        android:textStyle="bold"
+                        android:textColor="#111827" />
+
+                    <TextView
+                        android:id="@+id/heartPatrimoine"
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:gravity="center"
+                        android:minWidth="48dp"
+                        android:minHeight="48dp"
+                        android:text="♡"
+                        android:textSize="32sp"
+                        android:textColor="#E53935"
+                        android:padding="0dp"
+                        android:clickable="true"
+                        android:focusable="true" />
+                </LinearLayout>
 
                 <TextView
                     android:layout_width="match_parent"

@@ -36,15 +36,28 @@ public class AccueilFragment extends Fragment {
 
         super.onViewCreated(view, savedInstanceState);
 
-        Button btnExplorer = view.findViewById(R.id.btnExplorer);
-        Button btnGoItineraires = view.findViewById(R.id.btnGoItineraires);
-        Button btnGoCarte = view.findViewById(R.id.btnGoCarte);
-        Button btnGoFavoris = view.findViewById(R.id.btnGoFavoris);
-        Button btnCinq = view.findViewById(R.id.btnCinq);
+        Button btnExplorer = view.findViewById(R.id.btnDecouvrirSites);
+
+        Button btnGoItineraires = view.findViewById(R.id.btnItineraires);
+
+        Button btnGoCarte = view.findViewById(R.id.btnCarteTouristique);
+
+        Button btnGoFavoris = view.findViewById(R.id.btnMesFavoris);
+
+        Button btnCinq = view.findViewById(R.id.btnAPropos);
 
         if (btnExplorer != null) {
-            btnExplorer.setOnClickListener(v ->
-                    ouvrirPage(new SitesFragment()));
+            btnExplorer.setOnClickListener(v -> {
+                if (getActivity() instanceof MainActivity) {
+                    ((MainActivity) getActivity()).openFragment(new sitesFragment(), true);
+                } else if (isAdded()) {
+                    getParentFragmentManager()
+                            .beginTransaction()
+                            .replace(R.id.fragmentContainer, new sitesFragment())
+                            .addToBackStack(null)
+                            .commit();
+                }
+            });
         }
 
         if (btnGoItineraires != null) {
@@ -58,9 +71,17 @@ public class AccueilFragment extends Fragment {
         }
 
         if (btnGoFavoris != null) {
-            btnGoFavoris.setOnClickListener(v ->
-                    ouvrirPage(new FavorisFragment()));
+            btnGoFavoris.setOnClickListener(v -> {
+                if (getActivity() instanceof MainActivity) {
+                    ((MainActivity) getActivity()).openFragment(
+                            new FavorisFragment(),
+                            true
+                    );
+                }
+            });
         }
+
+
 
         if (btnCinq != null) {
             btnCinq.setOnClickListener(v ->
