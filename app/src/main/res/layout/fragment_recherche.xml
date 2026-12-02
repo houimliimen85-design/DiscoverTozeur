@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#F8FAFC">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Recherche et filtrage"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#1D4ED8"
+        android:layout_marginBottom="16dp"/>
+
+    <EditText
+        android:id="@+id/editRecherche"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Rechercher un site..."
+        android:drawableStart="@android:drawable/ic_menu_search"
+        android:padding="12dp"
+        android:background="@android:drawable/edit_text"
+        android:singleLine="true"
+        android:inputType="text"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Gouvernorat"
+        android:textStyle="bold"
+        android:textColor="#334155"
+        android:layout_marginTop="12dp"/>
+
+    <Spinner
+        android:id="@+id/spinnerGouvernorat"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:background="#FFFFFF"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Catégorie"
+        android:textStyle="bold"
+        android:textColor="#334155"
+        android:layout_marginTop="8dp"/>
+
+    <Spinner
+        android:id="@+id/spinnerCategorie"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:background="#FFFFFF"/>
+
+    <TextView
+        android:id="@+id/txtAucunResultat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Aucun site trouvé"
+        android:textSize="16sp"
+        android:textColor="#64748B"
+        android:gravity="center"
+        android:visibility="gone"
+        android:padding="20dp"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerSites"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="12dp"/>
+
+</LinearLayout>

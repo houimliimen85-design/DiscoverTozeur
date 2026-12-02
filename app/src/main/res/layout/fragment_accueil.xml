@@ -74,11 +74,26 @@
                 android:id="@+id/btnDecouvrirSites"
                 android:layout_width="0dp"
                 android:layout_height="38dp"
-                android:layout_marginEnd="6dp"
+                android:layout_marginEnd="3dp"
                 android:layout_weight="1"
                 android:insetTop="0dp"
                 android:insetBottom="0dp"
                 android:text="Découvrir les sites"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textSize="10sp"
+                app:backgroundTint="#5B6E55"
+                app:cornerRadius="20dp" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnRecherche"
+                android:layout_width="0dp"
+                android:layout_height="38dp"
+                android:layout_marginStart="3dp"
+                android:layout_marginEnd="3dp"
+                android:layout_weight="1"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                android:text="Recherche"
                 android:textAllCaps="false"
                 android:textColor="#FFFFFF"
                 android:textSize="10sp"
@@ -102,29 +117,27 @@
                 app:cornerRadius="20dp" />
 
             <com.google.android.material.button.MaterialButton
-                android:id="@+id/btnCarteTouristique"
+                android:id="@+id/btnGeolocalisation"
                 android:layout_width="0dp"
                 android:layout_height="38dp"
-                android:layout_marginStart="6dp"
+                android:layout_marginStart="3dp"
                 android:layout_weight="1"
                 android:insetTop="0dp"
                 android:insetBottom="0dp"
-                android:text="Carte touristique"
+                android:text="Geolocalisation"
                 android:textAllCaps="false"
                 android:textColor="#FFFFFF"
                 android:textSize="10sp"
                 app:backgroundTint="#5B6E55"
                 app:cornerRadius="20dp" />
         </LinearLayout>
-
-
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:gravity="center"
             android:orientation="horizontal"
-            android:weightSum="2">
+            android:layout_marginTop="8dp">
+
+
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnMesFavoris"
@@ -137,22 +150,23 @@
                 android:text="Mes favoris"
                 android:textAllCaps="false"
                 android:textColor="#FFFFFF"
-                android:textSize="11sp"
+                android:textSize="10sp"
                 app:backgroundTint="#5B6E55"
                 app:cornerRadius="20dp" />
 
-            <com.google.android.material.button.MaterialButton
+
+        <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnAPropos"
                 android:layout_width="0dp"
                 android:layout_height="38dp"
-                android:layout_marginStart="6dp"
+                android:layout_marginStart="3dp"
                 android:layout_weight="1"
                 android:insetTop="0dp"
                 android:insetBottom="0dp"
                 android:text="À propos"
                 android:textAllCaps="false"
                 android:textColor="#FFFFFF"
-                android:textSize="11sp"
+                android:textSize="10sp"
                 app:backgroundTint="#5B6E55"
                 app:cornerRadius="20dp" />
         </LinearLayout>
@@ -162,7 +176,7 @@
             android:id="@+id/tvPopularTitle"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
+            android:layout_marginTop="8dp"
             android:text="Destinations populaires en Tunisie"
             android:textColor="#1A1A1A"
             android:textSize="16sp"

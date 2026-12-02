@@ -9,7 +9,7 @@ import android.widget.Button;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.fragment.app.Fragment;
-
+import com.example.discovertozeur.RechercheFragment;
 public class AccueilFragment extends Fragment {
 
     public AccueilFragment() {
@@ -37,10 +37,11 @@ public class AccueilFragment extends Fragment {
         super.onViewCreated(view, savedInstanceState);
 
         Button btnExplorer = view.findViewById(R.id.btnDecouvrirSites);
+        Button btnRecherche = view.findViewById(R.id.btnRecherche);
 
         Button btnGoItineraires = view.findViewById(R.id.btnItineraires);
 
-        Button btnGoCarte = view.findViewById(R.id.btnCarteTouristique);
+        Button btnGoCarte = view.findViewById(R.id.btnGeolocalisation);
 
         Button btnGoFavoris = view.findViewById(R.id.btnMesFavoris);
 
@@ -59,7 +60,18 @@ public class AccueilFragment extends Fragment {
                 }
             });
         }
-
+        if (btnCinq != null) {
+            btnCinq.setOnClickListener(v ->
+                    ouvrirPage(new AProposFragment()));
+        }
+        if (btnRecherche != null) {
+            btnRecherche.setOnClickListener(v ->
+                    ouvrirPage(new com.example.discovertozeur.RechercheFragment()));
+        }
+        if (btnRecherche != null) {
+            btnRecherche.setOnClickListener(v ->
+                    ouvrirPage(new RechercheFragment()));
+        }
         if (btnGoItineraires != null) {
             btnGoItineraires.setOnClickListener(v ->
                     ouvrirPage(new itinerairesFragment()));
@@ -79,6 +91,11 @@ public class AccueilFragment extends Fragment {
                     );
                 }
             });
+        }
+
+        if (btnCinq != null) {
+            btnCinq.setOnClickListener(v ->
+                    ouvrirPage(new AProposFragment()));
         }
 
 

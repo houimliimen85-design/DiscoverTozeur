@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="10dp"
+    app:cardCornerRadius="14dp"
+    app:cardElevation="3dp"
+    app:cardBackgroundColor="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/txtNomSite"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nom du site"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#1D4ED8"/>
+
+        <TextView
+            android:id="@+id/txtGouvernoratSite"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Gouvernorat : Tozeur"
+            android:textColor="#475569"
+            android:layout_marginTop="6dp"/>
+
+        <TextView
+            android:id="@+id/txtCategorieSite"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Catégorie : Nature"
+            android:textColor="#475569"
+            android:layout_marginTop="4dp"/>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

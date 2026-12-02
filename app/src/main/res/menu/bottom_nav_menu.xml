@@ -10,6 +10,11 @@
         android:id="@+id/nav_decouvrir"
         android:icon="@android:drawable/ic_menu_search"
         android:title="Découvrir les sites" />
+    <item
+        android:id="@+id/nav_recherche"
+        android:icon="@android:drawable/ic_menu_search"
+        android:title="recherche et filtrage" />
+
 
     <item
         android:id="@+id/nav_favoris"
@@ -24,7 +29,7 @@
     <item
         android:id="@+id/nav_carte"
         android:icon="@android:drawable/ic_menu_mapmode"
-        android:title="Carte touristique" />
+        android:title="Géolocalisation" />
 
     <item
         android:id="@+id/nav_a_propos"

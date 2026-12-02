@@ -96,7 +96,7 @@ android:fillViewport="true">
             android:id="@+id/btnChebika"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Voir sur la carte"
+            android:text="Voir sur Géolocalisation"
             android:backgroundTint="#155B43"
             android:textColor="#FFFFFF"/>
 
@@ -143,7 +143,7 @@ android:fillViewport="true">
             android:id="@+id/btnTamerza"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Voir sur la carte"
+            android:text="Voir sur Géolocalisation"
             android:backgroundTint="#155B43"
             android:textColor="#FFFFFF"/>
 
@@ -190,7 +190,7 @@ android:fillViewport="true">
             android:id="@+id/btnOngJmel"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Voir sur la carte"
+            android:text="Voir sur Géolocalisation"
             android:backgroundTint="#155B43"
             android:textColor="#FFFFFF"/>
 
@@ -236,7 +236,7 @@ android:fillViewport="true">
             android:id="@+id/btnChott"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Voir sur la carte"
+            android:text="Voir sur Géolocalisation"
             android:backgroundTint="#155B43"
             android:textColor="#FFFFFF"/>
 

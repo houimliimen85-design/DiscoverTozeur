@@ -8,7 +8,7 @@
     <TextView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Carte touristique de Tozeur"
+        android:text="Géolocalisation de Tozeur"
         android:textSize="21sp"
         android:textStyle="bold"
         android:textColor="#2457C5"
